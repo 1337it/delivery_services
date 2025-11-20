@@ -1,0 +1,22 @@
+{
+ "actions": [],
+ "creation": "2025-01-20 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": ["name1"],
+ "fields": [
+  {"fieldname": "name1", "fieldtype": "Data", "label": "Name", "reqd": 1}
+ ], "naming_series": "ATT-.YYYY.-",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-20 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Delivery",
+ "name": "Driver Attendance",
+ "owner": "Administrator",
+ "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1}],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

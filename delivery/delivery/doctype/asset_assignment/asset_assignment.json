@@ -1,0 +1,116 @@
+{
+ "actions": [],
+ "creation": "2025-01-20 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "assignment_type",
+  "posting_date",
+  "posting_time",
+  "column_break_4",
+  "asset",
+  "to_section",
+  "to_holder_type",
+  "to_holder",
+  "condition_section",
+  "condition_at_issue",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "assignment_type",
+   "fieldtype": "Select",
+   "label": "Assignment Type",
+   "options": "Issue\\nReturn\\nTransfer",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "posting_time",
+   "fieldtype": "Time",
+   "label": "Posting Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "asset",
+   "fieldtype": "Link",
+   "label": "Asset",
+   "options": "Asset",
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_section",
+   "fieldtype": "Section Break",
+   "label": "To"
+  },
+  {
+   "fieldname": "to_holder_type",
+   "fieldtype": "Select",
+   "label": "To Holder Type",
+   "options": "Driver\\nHub\\nStore\\nClient",
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_holder",
+   "fieldtype": "Dynamic Link",
+   "label": "To Holder",
+   "options": "to_holder_type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "condition_section",
+   "fieldtype": "Section Break",
+   "label": "Condition & Notes"
+  },
+  {
+   "fieldname": "condition_at_issue",
+   "fieldtype": "Select",
+   "label": "Condition at Issue",
+   "options": "Excellent\\nGood\\nFair\\nPoor"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-01-20 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Delivery",
+ "name": "Asset Assignment",
+ "naming_series": "ASST-.YYYY.-",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "read": 1,
+   "role": "Operations Manager",
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "All"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,65 @@
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "delivery"
+authors = [
+    { name = "Delivery Team", email = "info@delivery.com" }
+]
+description = "Delivery operations management system for last-mile delivery companies"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    "frappe"
+]
+
+[project.urls]
+Home = "https://github.com/delivery/delivery"
+
+[tool.bench.dev-dependencies]
+# none
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "F",
+    "E",
+    "W",
+    "I",
+    "UP",
+    "B",
+    "RUF",
+]
+ignore = [
+    "B017", # assertRaises(Exception) - should be more specific
+    "B018", # Found useless expression.
+    "B023", # Function definition does not bind loop variable
+    "B904", # Within an except clause, raise exceptions with ...
+    "E101", # Indentation contains mixed spaces and tabs
+    "E402", # Module level import not at top of file
+    "E501", # Line too long
+    "E741", # Ambiguous variable name
+    "F401", # Module imported but unused
+    "F403", # 'from module import *' used; unable to detect undefined names
+    "F405", # Name may be undefined, or defined from star imports
+    "F722", # Syntax error in forward annotation
+    "F811", # Redefinition of unused name from line
+    "RUF001", # String contains ambiguous unicode character
+    "RUF002", # Docstring contains ambiguous unicode character
+    "RUF003", # Comment contains ambiguous unicode character
+    "RUF012", # Mutable class attributes should be annotated with `typing.ClassVar`
+    "RUF100", # Unused `noqa` directive
+    "UP009", # UTF-8 encoding declaration is unnecessary
+    "W191", # Indentation contains tabs
+]
+typing-modules = ["frappe.types.DF"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "tab"
+docstring-code-format = true

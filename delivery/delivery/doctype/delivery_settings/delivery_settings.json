@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "creation": "2025-01-20 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "company_details_section",
+  "default_company",
+  "default_currency",
+  "column_break_3",
+  "use_erpnext_hr",
+  "use_erpnext_payroll",
+  "integrations_section",
+  "enable_geolocation",
+  "enable_platform_api",
+  "default_rules_section",
+  "default_shift_duration",
+  "max_cod_threshold",
+  "cod_settlement_frequency",
+  "column_break_12",
+  "late_checkin_minutes",
+  "absence_penalty_amount",
+  "document_expiry_alert_days",
+  "incentive_rules_section",
+  "enable_auto_incentives",
+  "orders_per_day_target",
+  "column_break_18",
+  "incentive_per_order",
+  "perfect_attendance_bonus"
+ ],
+ "fields": [
+  {
+   "fieldname": "company_details_section",
+   "fieldtype": "Section Break",
+   "label": "Company Details"
+  },
+  {
+   "fieldname": "default_company",
+   "fieldtype": "Link",
+   "label": "Default Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "use_erpnext_hr",
+   "fieldtype": "Check",
+   "label": "Integrate with ERPNext HR"
+  },
+  {
+   "default": "0",
+   "fieldname": "use_erpnext_payroll",
+   "fieldtype": "Check",
+   "label": "Integrate with ERPNext Payroll"
+  },
+  {
+   "fieldname": "integrations_section",
+   "fieldtype": "Section Break",
+   "label": "Integrations"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_geolocation",
+   "fieldtype": "Check",
+   "label": "Enable Geolocation Tracking"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_platform_api",
+   "fieldtype": "Check",
+   "label": "Enable Platform API Integration"
+  },
+  {
+   "fieldname": "default_rules_section",
+   "fieldtype": "Section Break",
+   "label": "Default Rules"
+  },
+  {
+   "default": "8",
+   "fieldname": "default_shift_duration",
+   "fieldtype": "Float",
+   "label": "Default Shift Duration (hours)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "max_cod_threshold",
+   "fieldtype": "Currency",
+   "label": "Max COD with Driver Threshold"
+  },
+  {
+   "default": "Daily",
+   "fieldname": "cod_settlement_frequency",
+   "fieldtype": "Select",
+   "label": "COD Settlement Frequency",
+   "options": "Daily\nWeekly\nShift-wise",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "15",
+   "fieldname": "late_checkin_minutes",
+   "fieldtype": "Int",
+   "label": "Late Check-in Threshold (minutes)"
+  },
+  {
+   "fieldname": "absence_penalty_amount",
+   "fieldtype": "Currency",
+   "label": "Default Absence Penalty"
+  },
+  {
+   "default": "30",
+   "fieldname": "document_expiry_alert_days",
+   "fieldtype": "Int",
+   "label": "Document Expiry Alert (days)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "incentive_rules_section",
+   "fieldtype": "Section Break",
+   "label": "Incentive Rules"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_auto_incentives",
+   "fieldtype": "Check",
+   "label": "Auto-calculate Incentives"
+  },
+  {
+   "fieldname": "orders_per_day_target",
+   "fieldtype": "Int",
+   "label": "Orders/Day Target"
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "incentive_per_order",
+   "fieldtype": "Currency",
+   "label": "Incentive per Order"
+  },
+  {
+   "fieldname": "perfect_attendance_bonus",
+   "fieldtype": "Currency",
+   "label": "Perfect Attendance Bonus (monthly)"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-01-20 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Delivery",
+ "name": "Delivery Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Operations Manager"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
